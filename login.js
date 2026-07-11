@@ -5,8 +5,6 @@ import { chromium } from 'playwright';
 
   console.log("Browser launched successfully.");
 
-  console.log("Login credentials: ", process.env.PA_USERNAME, process.env.PA_PASSWORD);
-
   try {
     const page = await browser.newPage();
 
